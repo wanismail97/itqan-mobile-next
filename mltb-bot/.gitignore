@@ -1,0 +1,22 @@
+mltbenv/*
+config.py
+token.pickle
+rclone.conf
+.netrc
+log.txt
+cfg.zip
+accounts/*
+thumbnails/*
+rclone/*
+tokens/*
+sabnzbd/*
+list_drives.txt
+cookies.txt
+downloads/*
+*.session
+__pycache__/
+# Tambahan untuk repo Itqan (repo ini public)
+.env*
+*.pickle
+*.session-journal
+watch/
